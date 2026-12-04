@@ -1,7 +1,7 @@
 # Assignment 5: Collaborative Calculator Contribution
 
-**Student:** Rohan Gaikar (Roll No. 40)  
-**GitHub:** `Rohan7101` `<rohangaikar3@gmail.com>`
+**Student:** Syed Farhan ALi (Roll No. 48)  
+**GitHub:** `Farhan48` `<farhan695476@gmail.com>`
 
 ## Overview
 This folder contains `calculator.py` (`add` and `subtract` functions), unit tests in `tests/test_calculator.py`, and the contribution report in `CONTRIBUTION_REPORT.md`.
