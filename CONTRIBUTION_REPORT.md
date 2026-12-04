@@ -1,7 +1,7 @@
 # Contribution Report
 
 - **Student:** Rohan Gaikar (Roll No. 40)
-- **GitHub Username:** `Rohan7101` (`rohangaikar3@gmail.com`)
+- **GitHub Username:** `Farhan48` (`farhan695476@gmail.com`)
 - **Branch:** `feature/calc`
 - **PR Description:** Adds tested `add` and `subtract` functions in `calculator.py` with unit tests in `tests/test_calculator.py`.
 - **Local Verification:** `python3 -m unittest discover -s tests -v` — 2 tests passed (`test_add`, `test_subtract`).
